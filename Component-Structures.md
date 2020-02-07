@@ -1,16 +1,16 @@
-# HOME
+## HOME
 
 `<MainNav />` <br>
 `<FilterScroll />` <br>
 `<ScrollCards /> ` <br>
 
-# UPLOAD
+## UPLOAD
 
 `<UploadNav />`<br>
 `<UploadImage />`<br>
 `<Details />`<br>
 
-# DETAILS
+## DETAILS
 
 `<Dropdown />`<br>
 `<CheckboxList />`<br>
