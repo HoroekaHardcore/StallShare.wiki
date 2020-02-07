@@ -1,20 +1,20 @@
 # HOME
 
-<MainNav />
-<FilterScroll />
-<ScrollCards /> 
+`<MainNav />` <br>
+`<FilterScroll />` <br>
+`<ScrollCards /> ` <br>
 
 # UPLOAD
 
-<UploadNav />
-<UploadImage />
-<Details />
+`<UploadNav />`<br>
+`<UploadImage />`<br>
+`<Details />`<br>
 
 # DETAILS
 
-<Dropdown />
-<CheckboxList />
-<NoteInput />
+`<Dropdown />`<br>
+`<CheckboxList />`<br>
+`<NoteInput />`<br>
 <AddButton />
 
 
