@@ -2,6 +2,8 @@
 * id
 * name
 * address
+* latitude
+* longitude
 
 ## images
 * id
