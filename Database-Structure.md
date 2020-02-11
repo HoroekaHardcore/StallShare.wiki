@@ -8,8 +8,7 @@
 ## images
 * id
 * stall_id (foreign key)
-* date
-* time
+* posted_at
 * notes
 
 ## categories
